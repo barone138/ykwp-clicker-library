@@ -26,6 +26,20 @@
       "file": "configs/Updated%20Altmaker.zip",
       "sha": "580be8dfb003",
       "updated": "2026-11-23"
+    },
+    {
+      "name": "vanilla crank",
+      "description": "Automatically cranks the ymoney crank so u can get some exporbs.",
+      "author": "Nex",
+      "tags": [
+        "General"
+      ],
+      "screen": "720x1280",
+      "creator": "Mike",
+      "events": 5,
+      "file": "configs/vanilla%20crank.zip",
+      "sha": "b03a8e3451e2",
+      "updated": "2026-12-03"
     }
   ]
 }
