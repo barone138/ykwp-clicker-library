@@ -1,0 +1,10 @@
+{
+  "name": "hp send (acc swap + gate open)",
+  "description": "It automatically sends hp to ur main from ur alts.",
+  "author": "Chris",
+  "creator": "Mike",
+  "tags": [
+    "Gates"
+  ],
+  "screen": "720x1280"
+}

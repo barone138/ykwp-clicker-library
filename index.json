@@ -28,6 +28,20 @@
       "updated": "2026-11-23"
     },
     {
+      "name": "hp send (acc swap + gate open)",
+      "description": "It automatically sends hp to ur main from ur alts.",
+      "author": "Chris",
+      "tags": [
+        "Gates"
+      ],
+      "screen": "720x1280",
+      "creator": "Mike",
+      "events": 29,
+      "file": "configs/hp%20send%20%28acc%20swap%20gate%20open%29.zip",
+      "sha": "4d605b47833c",
+      "updated": "2026-12-03"
+    },
+    {
       "name": "vanilla crank",
       "description": "Automatically cranks the ymoney crank so u can get some exporbs.",
       "author": "Nex",
